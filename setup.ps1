@@ -45,6 +45,18 @@ if (Get-Command "uv" -ErrorAction SilentlyContinue) {
 # 4. Ensure public/clips directory exists
 New-Item -ItemType Directory -Force -Path "public\clips" | Out-Null
 
+# 4b. Ensure .claude\skills links to .agents\skills on Windows (fixes plain-text git symlinks)
+$claudeSkills = ".claude\skills"
+$agentsSkills = (Resolve-Path ".agents\skills").Path
+if ((Test-Path $claudeSkills) -and -not (Get-Item $claudeSkills).PSIsContainer) {
+    Remove-Item $claudeSkills -Force
+}
+if (-not (Test-Path $claudeSkills)) {
+    New-Item -ItemType Directory -Force -Path ".claude" | Out-Null
+    cmd /c mklink /J "$claudeSkills" "$agentsSkills" | Out-Null
+    Write-Host ">>> Linked .claude\skills -> .agents\skills (Claude Code parity)" -ForegroundColor Green
+}
+
 # 5. Optional: Clone Lemo Opuscar style library (non-commercial license)
 $lemoDir = Join-Path $HOME "lemo-opuscar"
 Write-Host ""

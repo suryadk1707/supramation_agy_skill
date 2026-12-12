@@ -138,7 +138,21 @@ npm run lint
 
 ---
 
-## 5. Recommended Repeatable Video Workflow
+## 5. Dual-Agent Support (Antigravity + Claude Code)
+
+Both agents share the exact same skills with zero collision:
+
+| Agent | Skills Path | Rules Path |
+|---|---|---|
+| **Google Antigravity** | `.agents/skills/` | `.agents/rules/video-production.md` |
+| **Claude Code** | `.claude/skills/` *(symlink → `../.agents/skills`)* | `CLAUDE.md` |
+
+- On **macOS / Linux**, Git preserves the `.claude/skills -> ../.agents/skills` symlink automatically.
+- On **Windows**, `setup.ps1` automatically converts a plain-text symlink into a native directory junction (`mklink /J`).
+
+---
+
+## 6. Recommended Repeatable Video Workflow
 
 1. Drop `voiceover.mp3` and `music.mp3` into `public/` (optional).
 2. Run `extract_beats.py` to generate `src/beats.json`.
