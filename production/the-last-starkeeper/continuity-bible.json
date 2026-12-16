@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "the-last-starkeeper",
+  "aspect_ratio": "16:9",
+  "style": {
+    "name": "Theatrical Painterly Animated Fantasy",
+    "medium": "high-end 2.5D/3D hybrid theatrical feature animation",
+    "texture": "hand-painted matte brushstrokes, sculpted matte rock and woven wool fabrics, fine atmospheric film grain, subtle anamorphic halation on starlight",
+    "camera_character": "virtual large-format theatrical cinema lens, graceful stabilized crane and dolly motion, rich multi-plane parallax depth, disciplined natural motion blur",
+    "prompt_anchor": "premium theatrical animated fantasy feature film, painterly handcrafted 3D-hybrid look with expressive brushwork on stone and cloud, mature mythic silhouette design, rich volumetric atmosphere, subtle film grain, refined cinema color grading",
+    "negative_anchor": "childish cartoon, chibi proportions, oversized glossy anime eyes, plastic toy CGI, sterile smooth gradients, generic fantasy game UI, neon cyberpunk glow, muddy brown shadows, baked-in text, subtitles, watermarks, flickering textures, jittery camera, warped hands or extra fingers"
+  },
+  "palette": {
+    "background": "#0B0F17",
+    "primary_accent": "#38BDF8",
+    "secondary_accent": "#F59E0B",
+    "neutrals": ["#161E2E", "#2C3340", "#4A4E5A", "#D8CFC0", "#F8FAFC"],
+    "mood_summary": "Deep midnight-obsidian void and cool slate blues anchored by two luminous poles: sacred celestial cyan (#38BDF8) and ancient warm amber-gold starlight (#F59E0B).",
+    "color_script": [
+      {
+        "act": "Act 1 — The Silent Kingdom (00:00–00:05)",
+        "temperature": "balanced cool indigo with warm hearth-gold highlights",
+        "dominant_colors": ["#0B0F17", "#1D3557", "#38BDF8", "#F59E0B"]
+      },
+      {
+        "act": "Act 2 — The Fall (00:05–00:10)",
+        "temperature": "desaturated cold abyssal navy",
+        "dominant_colors": ["#06090F", "#0B0F17", "#232B38", "#F59E0B"]
+      },
+      {
+        "act": "Act 3 — The Discovery (00:10–00:16)",
+        "temperature": "deep cavern charcoal punctuated by warm lantern amber and awakening cyan",
+        "dominant_colors": ["#0E131D", "#2C3340", "#F59E0B", "#38BDF8"]
+      },
+      {
+        "act": "Act 4 — The Revelation (00:16–00:23)",
+        "temperature": "luminous sapphire-cyan bloom with molten gold constellation veins",
+        "dominant_colors": ["#0B1628", "#38BDF8", "#F59E0B", "#F8FAFC"]
+      },
+      {
+        "act": "Act 5 — The Epic Promise (00:23–00:30)",
+        "temperature": "majestic dawn-of-stars navy, celestial cyan, and radiant amber",
+        "dominant_colors": ["#0B0F17", "#1E3A5F", "#38BDF8", "#F59E0B"]
+      }
+    ]
+  },
+  "typography": {
+    "headline_font": "Space Grotesk",
+    "body_font": "Inter",
+    "accent_color": "#F59E0B"
+  },
+  "characters": [
+    {
+      "char_id": "char_mara",
+      "name": "Mara (The Last Starkeeper)",
+      "description": "Lean 14-year-old girl with realistic stylized feature-animation proportions, weathered dark windblown hair tied loosely at the nape, quiet determined gaze, faint dust smudges on cheekbones, nimble expressive hands",
+      "wardrobe": "layered charcoal-slate wool tunic with subtle silver astronomical stitching along the collar, leather satchel strap across her chest, worn dark boots, and a heavy hooded midnight-indigo Starkeeper cloak trimmed in faint tarnished bronze thread",
+      "color_anchors": ["midnight indigo #161E2E", "charcoal slate #2C3340", "tarnished bronze-amber #F59E0B"],
+      "signature_props": ["obj_travel_lantern", "obj_starkeeper_cloak"],
+      "reference_images": [],
+      "prompt_anchor": "Mara, a 14-year-old girl with realistic painterly feature-animation proportions, dark windblown hair tied loosely at the nape, weathered calm features, wearing a charcoal-slate wool tunic with silver star-chart stitching, dark leather satchel strap, and a heavy hooded midnight-indigo cloak with tarnished bronze trim"
+    }
+  ],
+  "locations": [
+    {
+      "loc_id": "loc_starlight_kingdom",
+      "name": "Aethelgard — The Silent Kingdom",
+      "era_or_setting": "timeless mythic mountain-ringed citadel of terraced stone bridges, slender observatory spires, and steep slate roofs carved into misty alpine valleys",
+      "materials": "aged blue-gray basalt stone, dark wet slate tiles, weathered timber balconies, warm lantern glass windows",
+      "landmarks": ["Central Observatory Spire", "Crescent Viaduct Bridge", "Outer Ring Mountain Peaks"],
+      "default_time_of_day": "midnight under sacred starlight",
+      "screen_direction_note": "Mountain range frames the left and background; Central Observatory Spire anchors the upper-right third.",
+      "reference_images": [],
+      "prompt_anchor": "a vast ancient mythic mountain-ringed stone kingdom with terraced basalt viaducts, steep slate roofs, and a tall Central Observatory Spire nestled in misty alpine valleys beneath a protective canopy of stars"
+    },
+    {
+      "loc_id": "loc_forgotten_cavern",
+      "name": "The Star-Well Cavern",
+      "era_or_setting": "colossal subterranean sanctuary hollowed inside a forgotten granite peak, ringed by colossal eroded stone pillars, recessed celestial wall reliefs, and a mirror-still shallow obsidian pool at the center",
+      "materials": "ancient wet dark granite, carved celestial bronze inlays etched into rock strata, glassy shallow black water",
+      "landmarks": ["Floating Star-Core Pedestal", "Mirror Pool", "Spiral Ancient Stairway", "Vaulted Constellation Ceiling"],
+      "default_time_of_day": "perpetual subterranean night",
+      "screen_direction_note": "Mara descends the stairway from upper-left toward the Star-Core at center-right.",
+      "reference_images": [],
+      "prompt_anchor": "a colossal ancient subterranean cavern hollowed beneath a forgotten mountain, dark wet granite pillars carved with tarnished bronze celestial rings, a glassy shallow mirror-still black pool, and a vaulted cathedral-like stone ceiling"
+    },
+    {
+      "loc_id": "loc_mountain_summit",
+      "name": "Watchtower Ridge Summit",
+      "era_or_setting": "sheer snow-dusted basalt peak overlooking the dark kingdom valley far below, with wind-swept ancient stepping stones leading to a crumbling cliff edge",
+      "materials": "cragged frost-rimmed obsidian basalt, wind-blown snow wisps, moss-darkened stone monoliths",
+      "landmarks": ["Overlook Cliff Ledge", "Far Valley Kingdom Silhouette", "Reignited Star Canopy"],
+      "default_time_of_day": "deep night breaking into star-lit brilliance",
+      "screen_direction_note": "Mara faces frame-right looking out across the valley; camera orbits clockwise around her shoulder into the sky.",
+      "reference_images": [],
+      "prompt_anchor": "a sheer frost-rimmed basalt mountain summit ledge overlooking a vast shadowed alpine valley and distant darkened kingdom far below, swept by crisp high-altitude wind and clouds"
+    }
+  ],
+  "objects": [
+    {
+      "obj_id": "obj_star_core",
+      "name": "The Dormant Star-Core",
+      "material": "faceted translucent obsidian-crystal heart housing suspended liquid amber-gold and cyan starlight filaments",
+      "scale": "roughly the size of two cupped human hands, hovering slightly above a carved stone plinth",
+      "wear_or_patina": "micro-fractures etched with ancient luminous geometry, swirling stardust halo",
+      "reference_images": [],
+      "prompt_anchor": "a floating faceted translucent crystal star-core the size of two cupped hands containing swirling threads of warm amber-gold (#F59E0B) and celestial cyan (#38BDF8) starlight inside delicate ancient fissures"
+    },
+    {
+      "obj_id": "obj_travel_lantern",
+      "name": "Mara's Brass Field Lantern",
+      "material": "battered dark brass cage with smoked curved glass and a small unsteady oil flame",
+      "scale": "handheld forearm height",
+      "wear_or_patina": "soot streaks, dented bail handle, warm amber reflection on glass edges",
+      "reference_images": [],
+      "prompt_anchor": "a battered dark brass handheld field lantern with smoked curved glass casting a small unsteady warm amber flame"
+    },
+    {
+      "obj_id": "obj_starkeeper_cloak",
+      "name": "The Starkeeper's Cloak",
+      "material": "heavy woven midnight-indigo wool cloth with hidden constellations woven in tarnished bronze and starlight-reactive filament",
+      "scale": "full-length sweeping hooded cloak catching mountain wind",
+      "wear_or_patina": "frayed hem from long travel; luminous cyan-gold star-threads awaken cleanly along the seams in Act 4–5",
+      "reference_images": [],
+      "prompt_anchor": "a heavy woven midnight-indigo hooded wool cloak with fine constellation embroidery that shimmers with subtle cyan and gold starlight filaments"
+    }
+  ],
+  "lighting_setups": [
+    {
+      "light_id": "light_celestial_sanctuary",
+      "name": "Sacred Canopy Illumination",
+      "key_direction": "overhead high celestial dome",
+      "quality": "soft luminous silver-cyan ambient wash",
+      "color_contrast": "cool starry indigo-cyan (#38BDF8) balanced against tiny distant amber village windows (#F59E0B)",
+      "practical_sources": ["overhead constellations", "protective starlight dome veil", "tiny warm cottage windows"],
+      "prompt_anchor": "luminous overhead cyan-silver starlight casting a protective translucent glow over deep midnight-indigo architecture dotted with tiny warm amber hearth windows"
+    },
+    {
+      "light_id": "light_extinguished_void",
+      "name": "Extinguished Sky Void",
+      "key_direction": "negligible cold ambient, pinpoint rim from single surviving star at upper-center",
+      "quality": "high-contrast oppressive darkness with crisp dark silhouettes",
+      "color_contrast": "near-black abyss (#0B0F17) vs single defiant warm-gold pinpoint star (#F59E0B)",
+      "practical_sources": ["one solitary distant star"],
+      "prompt_anchor": "oppressive pitch-indigo darkness swallowing the landscape into crisp silhouette, broken only by one solitary defiant pinpoint of warm amber-gold starlight high above"
+    },
+    {
+      "light_id": "light_cavern_biolum",
+      "name": "Dual-Temperature Cavern Contrast",
+      "key_direction": "warm practical lantern key from frame-left vs cool pulsing star-core fill from frame-right/center",
+      "quality": "painterly chiaroscuro with soft water-bounce caustics",
+      "color_contrast": "warm soot-amber lantern (#F59E0B) vs cool breathing cyan star-core (#38BDF8) inside deep granite shadow",
+      "practical_sources": ["obj_travel_lantern", "obj_star_core", "mirror pool reflections"],
+      "prompt_anchor": "dramatic chiaroscuro lighting with a battered brass lantern casting warm amber light across wet granite from frame-left, balanced by the cool cyan-and-gold pulse of the floating star-core reflecting across black mirror water"
+    },
+    {
+      "light_id": "light_awakening_supernova",
+      "name": "Star-Map Awakening Bloom",
+      "key_direction": "explosive radial upward light from the Star-Core shifting to full celestial canopy rim light",
+      "quality": "volumetric rays, shimmering golden caustics, clean controlled bloom (never clipped flat white)",
+      "color_contrast": "electric celestial cyan (#38BDF8) and molten gold (#F59E0B) carving through deep midnight navy (#0B0F17)",
+      "practical_sources": ["awakened Star-Core", "reigniting ceiling constellations", "glowing cloak star-threads"],
+      "prompt_anchor": "radiant volumetric beams of celestial cyan (#38BDF8) and molten amber-gold (#F59E0B) erupting upward from the Star-Core, illuminating ancient bronze ceiling constellations and wrapping Mara in crisp starlight rim illumination"
+    }
+  ],
+  "do_list": [
+    "Maintain realistic painterly feature-animation proportions for Mara across every shot.",
+    "Preserve consistent dual-accent palette discipline: deep midnight (#0B0F17), celestial cyan (#38BDF8), and warm amber-gold (#F59E0B).",
+    "Keep Mara's hood/hair silhouette and left-to-right journey direction consistent across cuts.",
+    "Preserve subtle atmospheric film grain, volumetric dust/snow, and lens halation on starlight across all 10 shots.",
+    "Reserve the final 2.4 seconds (27.6–30.0s) for a clean theatrical title card over breathing starlight."
+  ],
+  "do_not_list": [
+    "No childish cartoon proportions, oversized anime eyes, or plastic toy-like CGI shaders.",
+    "No generic floating rune rings that resemble video-game HUDs or mobile fantasy ads.",
+    "No flat solid black fades between acts; use motivated visual transitions (match cut, light wipe, J-cut, L-cut).",
+    "No AI-generated readable text or logos inside video clips — render the title card exclusively as a crisp Remotion motion_graphics layer."
+  ]
+}

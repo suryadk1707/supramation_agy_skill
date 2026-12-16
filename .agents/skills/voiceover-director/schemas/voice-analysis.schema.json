@@ -1,0 +1,168 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://studio.local/schemas/voice-analysis.schema.json",
+  "title": "Voice Analysis Schema",
+  "description": "Structured transcript, timestamp, pause, emphasis, speaker, and emotion analysis produced from either voiceover audio (MP3/WAV) via Antigravity's active audio-capable model (or any model-agnostic audio analyzer / local hybrid fallback) or estimated from a pasted script.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "project_id",
+    "mode",
+    "timing_source",
+    "duration_sec",
+    "transcript",
+    "sentences",
+    "speakers",
+    "metadata"
+  ],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "project_id": { "type": "string", "minLength": 1 },
+    "mode": {
+      "type": "string",
+      "enum": ["audio", "script", "audio+script"]
+    },
+    "timing_source": {
+      "type": "string",
+      "enum": ["direct_audio_ai", "hybrid_local", "estimated", "manual"]
+    },
+    "language": { "type": ["string", "null"], "default": "en" },
+    "duration_sec": { "type": "number", "minimum": 0 },
+    "estimated_wpm": { "type": ["number", "null"], "minimum": 60, "maximum": 300 },
+    "audio": {
+      "type": ["object", "null"],
+      "properties": {
+        "file_path": { "type": "string" },
+        "format": { "type": "string" },
+        "sample_rate_hz": { "type": "integer", "minimum": 8000 },
+        "channels": { "type": "integer", "minimum": 1 },
+        "codec": { "type": ["string", "null"] }
+      },
+      "required": ["file_path", "format", "sample_rate_hz", "channels"]
+    },
+    "transcript": { "type": "string" },
+    "speakers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["speaker_id", "label"],
+        "properties": {
+          "speaker_id": { "type": "string", "pattern": "^spk_[0-9]+$" },
+          "label": { "type": "string" },
+          "voice_profile": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "speaker_changes": {
+      "type": ["array", "null"],
+      "items": {
+        "type": "object",
+        "required": ["speaker_id", "start_sec", "end_sec"],
+        "properties": {
+          "speaker_id": { "type": "string" },
+          "start_sec": { "type": "number", "minimum": 0 },
+          "end_sec": { "type": "number", "minimum": 0 }
+        }
+      }
+    },
+    "sentences": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "text", "start_sec", "end_sec", "speaker_id", "emotion_delivery"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^sent_[0-9]+$" },
+          "text": { "type": "string" },
+          "start_sec": { "type": "number", "minimum": 0 },
+          "end_sec": { "type": "number", "minimum": 0 },
+          "speaker_id": { "type": "string" },
+          "paragraph_index": { "type": "integer", "minimum": 0 },
+          "words_range": {
+            "type": ["array", "null"],
+            "items": { "type": "integer", "minimum": 0 },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "confidence": { "type": ["number", "null"], "minimum": 0, "maximum": 1 },
+          "emotion_delivery": {
+            "type": "object",
+            "required": ["primary_emotion", "energy", "delivery_style", "is_inferred"],
+            "properties": {
+              "primary_emotion": { "type": "string" },
+              "secondary_emotion": { "type": ["string", "null"] },
+              "valence": { "type": ["number", "null"], "minimum": -1, "maximum": 1 },
+              "arousal": { "type": ["number", "null"], "minimum": 0, "maximum": 1 },
+              "pace_wpm": { "type": ["number", "null"], "minimum": 0 },
+              "energy": { "type": "string", "enum": ["low", "medium", "high"] },
+              "delivery_style": { "type": "string" },
+              "is_inferred": { "type": "boolean" },
+              "notes": { "type": ["string", "null"] }
+            }
+          }
+        }
+      }
+    },
+    "words": {
+      "type": ["array", "null"],
+      "items": {
+        "type": "object",
+        "required": ["word", "start_sec", "end_sec", "speaker_id"],
+        "properties": {
+          "word": { "type": "string" },
+          "start_sec": { "type": "number", "minimum": 0 },
+          "end_sec": { "type": "number", "minimum": 0 },
+          "speaker_id": { "type": "string" },
+          "confidence": { "type": ["number", "null"], "minimum": 0, "maximum": 1 }
+        }
+      }
+    },
+    "pauses": {
+      "type": ["array", "null"],
+      "items": {
+        "type": "object",
+        "required": ["start_sec", "end_sec", "duration_sec", "kind"],
+        "properties": {
+          "start_sec": { "type": "number", "minimum": 0 },
+          "end_sec": { "type": "number", "minimum": 0 },
+          "duration_sec": { "type": "number", "minimum": 0 },
+          "kind": {
+            "type": "string",
+            "enum": ["micro_beat", "breath", "dramatic_pause", "section_break"]
+          }
+        }
+      }
+    },
+    "emphasis": {
+      "type": ["array", "null"],
+      "items": {
+        "type": "object",
+        "required": ["text", "start_sec", "end_sec", "type", "intensity"],
+        "properties": {
+          "text": { "type": "string" },
+          "start_sec": { "type": "number", "minimum": 0 },
+          "end_sec": { "type": "number", "minimum": 0 },
+          "type": {
+            "type": "string",
+            "enum": ["stress", "pitch_peak", "loudness", "elongation", "slow_down", "textual_cue"]
+          },
+          "intensity": { "type": "string", "enum": ["low", "medium", "high"] },
+          "reason": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "required": ["provider", "created_at"],
+      "properties": {
+        "provider": { "type": "string" },
+        "model": { "type": ["string", "null"] },
+        "created_at": { "type": "string" },
+        "warnings": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    }
+  }
+}

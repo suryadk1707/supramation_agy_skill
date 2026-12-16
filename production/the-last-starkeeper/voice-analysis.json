@@ -1,0 +1,222 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "the-last-starkeeper",
+  "mode": "script",
+  "timing_source": "estimated",
+  "language": "en",
+  "duration_sec": 30.0,
+  "estimated_wpm": 124,
+  "audio": null,
+  "transcript": "Before the world learned to fear the dark… the stars protected it. But one night, the sky went silent. Every star disappeared… except one. Deep beneath a forgotten mountain, a young girl discovered a light that remembered her name. And when she touched it, an ancient truth awakened… The stars were never gone. They were waiting. For the last Starkeeper… had finally returned.",
+  "speakers": [
+    {
+      "speaker_id": "spk_1",
+      "label": "Narrator",
+      "voice_profile": "contemplative theatrical narrator (script target — not acoustically measured)"
+    }
+  ],
+  "speaker_changes": null,
+  "sentences": [
+    {
+      "id": "sent_1",
+      "text": "Before the world learned to fear the dark… the stars protected it.",
+      "start_sec": 0.4,
+      "end_sec": 4.7,
+      "speaker_id": "spk_1",
+      "paragraph_index": 0,
+      "words_range": null,
+      "confidence": null,
+      "emotion_delivery": {
+        "primary_emotion": "reverence",
+        "secondary_emotion": "mythic_wonder",
+        "valence": null,
+        "arousal": null,
+        "pace_wpm": 125,
+        "energy": "medium",
+        "delivery_style": "hushed_legendary_opening",
+        "is_inferred": true,
+        "notes": "Inferred from mythic phrasing and ellipsis before 'the stars protected it'."
+      }
+    },
+    {
+      "id": "sent_2",
+      "text": "But one night, the sky went silent.",
+      "start_sec": 5.2,
+      "end_sec": 7.3,
+      "speaker_id": "spk_1",
+      "paragraph_index": 1,
+      "words_range": null,
+      "confidence": null,
+      "emotion_delivery": {
+        "primary_emotion": "unease",
+        "secondary_emotion": "ominous_stillness",
+        "valence": null,
+        "arousal": null,
+        "pace_wpm": 120,
+        "energy": "low",
+        "delivery_style": "quiet_foreboding",
+        "is_inferred": true,
+        "notes": "Inferred from contrastive pivot 'But one night'."
+      }
+    },
+    {
+      "id": "sent_3",
+      "text": "Every star disappeared… except one.",
+      "start_sec": 7.6,
+      "end_sec": 9.8,
+      "speaker_id": "spk_1",
+      "paragraph_index": 1,
+      "words_range": null,
+      "confidence": null,
+      "emotion_delivery": {
+        "primary_emotion": "isolation",
+        "secondary_emotion": "fragile_hope",
+        "valence": null,
+        "arousal": null,
+        "pace_wpm": 115,
+        "energy": "low",
+        "delivery_style": "deliberate_whisper_hold",
+        "is_inferred": true,
+        "notes": "Ellipsis signals a held breath before 'except one'."
+      }
+    },
+    {
+      "id": "sent_4",
+      "text": "Deep beneath a forgotten mountain, a young girl discovered a light that remembered her name.",
+      "start_sec": 10.4,
+      "end_sec": 15.6,
+      "speaker_id": "spk_1",
+      "paragraph_index": 2,
+      "words_range": null,
+      "confidence": null,
+      "emotion_delivery": {
+        "primary_emotion": "discovery",
+        "secondary_emotion": "intimacy",
+        "valence": null,
+        "arousal": null,
+        "pace_wpm": 132,
+        "energy": "medium",
+        "delivery_style": "intimate_narrative_pull",
+        "is_inferred": true,
+        "notes": "Shifts from cosmic scale to solitary human wonder."
+      }
+    },
+    {
+      "id": "sent_5",
+      "text": "And when she touched it, an ancient truth awakened…",
+      "start_sec": 16.3,
+      "end_sec": 19.3,
+      "speaker_id": "spk_1",
+      "paragraph_index": 3,
+      "words_range": null,
+      "confidence": null,
+      "emotion_delivery": {
+        "primary_emotion": "anticipation",
+        "secondary_emotion": "awe",
+        "valence": null,
+        "arousal": null,
+        "pace_wpm": 130,
+        "energy": "high",
+        "delivery_style": "rising_swell",
+        "is_inferred": true,
+        "notes": "Ellipsis leads directly into the revelation turn."
+      }
+    },
+    {
+      "id": "sent_6",
+      "text": "The stars were never gone. They were waiting.",
+      "start_sec": 19.9,
+      "end_sec": 22.8,
+      "speaker_id": "spk_1",
+      "paragraph_index": 4,
+      "words_range": null,
+      "confidence": null,
+      "emotion_delivery": {
+        "primary_emotion": "revelation",
+        "secondary_emotion": "triumph",
+        "valence": null,
+        "arousal": null,
+        "pace_wpm": 122,
+        "energy": "high",
+        "delivery_style": "resonant_declarative",
+        "is_inferred": true,
+        "notes": "Two short punchy lines forming the emotional climax."
+      }
+    },
+    {
+      "id": "sent_7",
+      "text": "For the last Starkeeper… had finally returned.",
+      "start_sec": 23.6,
+      "end_sec": 27.6,
+      "speaker_id": "spk_1",
+      "paragraph_index": 5,
+      "words_range": null,
+      "confidence": null,
+      "emotion_delivery": {
+        "primary_emotion": "epic_resolve",
+        "secondary_emotion": "transcendence",
+        "valence": null,
+        "arousal": null,
+        "pace_wpm": 110,
+        "energy": "high",
+        "delivery_style": "grand_theatrical_cadence",
+        "is_inferred": true,
+        "notes": "Leaves 2.4s tail (27.6–30.0s) for title resolve and musical tail."
+      }
+    }
+  ],
+  "words": null,
+  "pauses": null,
+  "emphasis": [
+    {
+      "text": "the stars protected it",
+      "start_sec": 3.0,
+      "end_sec": 4.7,
+      "type": "textual_cue",
+      "intensity": "medium",
+      "reason": "Opening mythic promise following ellipsis"
+    },
+    {
+      "text": "except one",
+      "start_sec": 8.9,
+      "end_sec": 9.8,
+      "type": "textual_cue",
+      "intensity": "high",
+      "reason": "Contrasting solitary survivor image before Act II shift"
+    },
+    {
+      "text": "remembered her name",
+      "start_sec": 14.3,
+      "end_sec": 15.6,
+      "type": "textual_cue",
+      "intensity": "medium",
+      "reason": "Intimate emotional hook introducing the protagonist's destiny"
+    },
+    {
+      "text": "never gone. They were waiting.",
+      "start_sec": 20.6,
+      "end_sec": 22.8,
+      "type": "textual_cue",
+      "intensity": "high",
+      "reason": "Core thesis reversal and visual climax"
+    },
+    {
+      "text": "the last Starkeeper",
+      "start_sec": 24.0,
+      "end_sec": 25.5,
+      "type": "textual_cue",
+      "intensity": "high",
+      "reason": "Title payoff"
+    }
+  ],
+  "metadata": {
+    "provider": "script_estimator",
+    "model": null,
+    "created_at": "2026-12-15T18:43:00+05:30",
+    "warnings": [
+      "Script-only input: no audio file was provided. All timestamps are estimated to honor the user's 30-second chapter markers (00:00–00:05, 00:05–00:10, 00:10–00:16, 00:16–00:23, 00:23–00:30).",
+      "Acoustic-only fields (words, pauses, speaker_changes, audio, valence, arousal) are explicitly null.",
+      "When real voiceover audio is recorded, re-run Stage 1 in audio+script mode to lock exact timestamps."
+    ]
+  }
+}

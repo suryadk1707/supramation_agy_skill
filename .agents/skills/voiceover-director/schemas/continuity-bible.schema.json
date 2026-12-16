@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://studio.local/schemas/continuity-bible.schema.json",
+  "title": "Visual Continuity Bible Schema",
+  "description": "Locked visual identity covering characters, locations, objects, lighting setups, color palette, typography, and style guards injected verbatim across all shot prompts.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "project_id",
+    "style",
+    "palette",
+    "typography",
+    "characters",
+    "locations",
+    "objects",
+    "lighting_setups",
+    "do_list",
+    "do_not_list"
+  ],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "project_id": { "type": "string", "minLength": 1 },
+    "aspect_ratio": { "type": "string", "enum": ["16:9", "9:16", "1:1", "2.39:1"] },
+    "style": {
+      "type": "object",
+      "required": ["name", "medium", "texture", "prompt_anchor"],
+      "properties": {
+        "name": { "type": "string" },
+        "medium": { "type": "string" },
+        "texture": { "type": "string" },
+        "camera_character": { "type": ["string", "null"] },
+        "prompt_anchor": { "type": "string" },
+        "negative_anchor": { "type": "string" }
+      }
+    },
+    "palette": {
+      "type": "object",
+      "required": ["background", "primary_accent", "secondary_accent", "mood_summary"],
+      "properties": {
+        "background": { "type": "string" },
+        "primary_accent": { "type": "string" },
+        "secondary_accent": { "type": "string" },
+        "neutrals": { "type": "array", "items": { "type": "string" } },
+        "mood_summary": { "type": "string" },
+        "color_script": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["act", "temperature", "dominant_colors"],
+            "properties": {
+              "act": { "type": "string" },
+              "temperature": { "type": "string" },
+              "dominant_colors": { "type": "array", "items": { "type": "string" } }
+            }
+          }
+        }
+      }
+    },
+    "typography": {
+      "type": "object",
+      "required": ["headline_font", "body_font"],
+      "properties": {
+        "headline_font": { "type": "string" },
+        "body_font": { "type": "string" },
+        "accent_color": { "type": ["string", "null"] }
+      }
+    },
+    "characters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["char_id", "name", "description", "wardrobe", "prompt_anchor"],
+        "properties": {
+          "char_id": { "type": "string", "pattern": "^char_[a-z0-9_]+$" },
+          "name": { "type": "string" },
+          "description": { "type": "string" },
+          "wardrobe": { "type": "string" },
+          "color_anchors": { "type": "array", "items": { "type": "string" } },
+          "signature_props": { "type": "array", "items": { "type": "string" } },
+          "reference_images": { "type": "array", "items": { "type": "string" } },
+          "prompt_anchor": { "type": "string" }
+        }
+      }
+    },
+    "locations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["loc_id", "name", "era_or_setting", "materials", "prompt_anchor"],
+        "properties": {
+          "loc_id": { "type": "string", "pattern": "^loc_[a-z0-9_]+$" },
+          "name": { "type": "string" },
+          "era_or_setting": { "type": "string" },
+          "materials": { "type": "string" },
+          "landmarks": { "type": "array", "items": { "type": "string" } },
+          "default_time_of_day": { "type": ["string", "null"] },
+          "screen_direction_note": { "type": ["string", "null"] },
+          "reference_images": { "type": "array", "items": { "type": "string" } },
+          "prompt_anchor": { "type": "string" }
+        }
+      }
+    },
+    "objects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["obj_id", "name", "material", "scale", "prompt_anchor"],
+        "properties": {
+          "obj_id": { "type": "string", "pattern": "^obj_[a-z0-9_]+$" },
+          "name": { "type": "string" },
+          "material": { "type": "string" },
+          "scale": { "type": "string" },
+          "wear_or_patina": { "type": ["string", "null"] },
+          "reference_images": { "type": "array", "items": { "type": "string" } },
+          "prompt_anchor": { "type": "string" }
+        }
+      }
+    },
+    "lighting_setups": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["light_id", "name", "key_direction", "quality", "color_contrast", "prompt_anchor"],
+        "properties": {
+          "light_id": { "type": "string", "pattern": "^light_[a-z0-9_]+$" },
+          "name": { "type": "string" },
+          "key_direction": { "type": "string" },
+          "quality": { "type": "string" },
+          "color_contrast": { "type": "string" },
+          "practical_sources": { "type": "array", "items": { "type": "string" } },
+          "prompt_anchor": { "type": "string" }
+        }
+      }
+    },
+    "do_list": { "type": "array", "items": { "type": "string" } },
+    "do_not_list": { "type": "array", "items": { "type": "string" } }
+  }
+}

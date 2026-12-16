@@ -1,0 +1,529 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "the-last-starkeeper",
+  "title": "The Last Starkeeper",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "timing_source": "estimated",
+  "total_duration_sec": 30.0,
+  "total_frames": 900,
+  "refs": {
+    "voice_analysis": "production/the-last-starkeeper/voice-analysis.json",
+    "continuity_bible": "production/the-last-starkeeper/continuity-bible.json",
+    "beats_json": null
+  },
+  "audio": {
+    "voiceover_path": null,
+    "music_path": null,
+    "music_bpm": 76,
+    "captions_enabled": true
+  },
+  "scenes": [
+    {
+      "scene_id": "scn_01",
+      "title": "The Silent Kingdom",
+      "arc_beat": "hook",
+      "start_sec": 0.0,
+      "end_sec": 5.0,
+      "duration_sec": 5.0,
+      "start_frame": 0,
+      "duration_frames": 150,
+      "emotion": "reverence",
+      "energy": "medium",
+      "location_id": "loc_starlight_kingdom",
+      "sentence_ids": ["sent_1"],
+      "narration_summary": "A mythic mountain kingdom sleeps beneath a living protective canopy of stars.",
+      "shots": [
+        {
+          "shot_id": "sh_01_01",
+          "start_sec": 0.0,
+          "duration_sec": 3.0,
+          "start_frame": 0,
+          "duration_frames": 90,
+          "beat_snapped_frame": 0,
+          "asset_mode": "ai_video",
+          "asset_path": null,
+          "visual_purpose": "Open with theatrical scale: establish Aethelgard nestled beneath an immense protective star canopy.",
+          "narration_anchor": "Before the world learned to fear the dark…",
+          "on_screen_text": null,
+          "shotcraft_ref": "crane-rise-reveal",
+          "continuity_refs": {
+            "characters": [],
+            "locations": ["loc_starlight_kingdom"],
+            "objects": [],
+            "lighting": "light_celestial_sanctuary"
+          },
+          "cinematography": {
+            "shot_size": "AERIAL",
+            "composition": "Deep multi-plane alpine valley sweeping from dark pine ridge foreground across viaduct bridge to the Central Observatory Spire on the upper-right third",
+            "camera_movement": "slow graceful crane rise and forward glide over mist",
+            "lens_language": "24mm large-format equivalent, deep focus, delicate anamorphic starlight halation",
+            "lighting": "light_celestial_sanctuary",
+            "atmosphere": "Silvery low-lying alpine mist curling between stone viaduct arches, drifting translucent starlight motes"
+          },
+          "transition_in": "none",
+          "transition_out": "cut_on_action",
+          "generation_prompt": {
+            "prompt": "Aerial extreme long shot, 24mm large-format theatrical cinema lens, deep focus, multi-plane alpine depth. Above a vast ancient mythic mountain-ringed stone kingdom with terraced basalt viaducts, steep slate roofs, and a tall Central Observatory Spire nestled in misty alpine valleys beneath a protective canopy of stars. Motion: serene wisps of valley mist drift beneath the viaduct arches while delicate cyan-silver aurora-like ribbons of starlight arch gently overhead like a living shield. Camera: slow graceful crane rise gliding steadily forward over the valley ridge toward the glowing spire. Lighting: luminous overhead cyan-silver starlight casting a protective translucent glow over deep midnight-indigo architecture dotted with tiny warm amber hearth windows. Atmosphere: crisp mountain air, painterly layered cloud strata, subtle anamorphic star halation. Style: premium theatrical animated fantasy feature film, painterly handcrafted 3D-hybrid look with expressive brushwork on stone and cloud, mature mythic silhouette design, rich volumetric atmosphere, subtle film grain, refined cinema color grading.",
+            "negative_prompt": "childish cartoon, chibi proportions, oversized glossy anime eyes, plastic toy CGI, sterile smooth gradients, generic fantasy game UI, neon cyberpunk glow, baked-in text, watermarks, jittery camera, rapid zoom",
+            "aspect_ratio": "16:9",
+            "duration_sec": 3.5,
+            "motion_intensity": "low",
+            "camera_motion_tag": "crane_rise_forward",
+            "reference_image_strategy": "style_ref"
+          },
+          "sfx_cues": [
+            { "at_sec": 0.0, "query": "celestial shimmer atmospheric pad soft wind", "purpose": "Open mythic world bed", "asset_path": null }
+          ]
+        },
+        {
+          "shot_id": "sh_01_02",
+          "start_sec": 3.0,
+          "duration_sec": 2.0,
+          "start_frame": 90,
+          "duration_frames": 60,
+          "beat_snapped_frame": 90,
+          "asset_mode": "ai_video",
+          "asset_path": null,
+          "visual_purpose": "Deliver visual proof of 'the stars protected it' as a gossamer wave of starlight shields the spire.",
+          "narration_anchor": "…the stars protected it.",
+          "on_screen_text": null,
+          "shotcraft_ref": null,
+          "continuity_refs": {
+            "characters": [],
+            "locations": ["loc_starlight_kingdom"],
+            "objects": [],
+            "lighting": "light_celestial_sanctuary"
+          },
+          "cinematography": {
+            "shot_size": "MS",
+            "composition": "Low-angle framing up the ornate basalt Observatory Spire toward the shimmering translucent sky dome crossing frame left to right",
+            "camera_movement": "slow tilt-up following the ripple of starlight across the spire finial",
+            "lens_language": "50mm equivalent, moderate shallow depth of field with crisp foreground spire masonry",
+            "lighting": "light_celestial_sanctuary",
+            "atmosphere": "Fine golden-cyan stardust gently falling around dark slate battlements"
+          },
+          "transition_in": "cut_on_action",
+          "transition_out": "j_cut",
+          "generation_prompt": {
+            "prompt": "Medium low-angle shot, 50mm theatrical cinema lens, crisp foreground stone masonry with dreamy celestial background. Looking upward at the upper stone crown and bronze astrolabe finial of the tall Central Observatory Spire inside a vast ancient mythic mountain-ringed stone kingdom with terraced basalt viaducts, steep slate roofs, and a tall Central Observatory Spire nestled in misty alpine valleys beneath a protective canopy of stars. Motion: a delicate luminous veil of cyan and gold starlight ripples quietly across the night dome above the spire, drifting faint stardust downward. Camera: smooth slow upward tilt following the protective starlight wave. Lighting: luminous overhead cyan-silver starlight casting a protective translucent glow over deep midnight-indigo architecture dotted with tiny warm amber hearth windows. Atmosphere: calm sacred dust motes and faint cold mist. Style: premium theatrical animated fantasy feature film, painterly handcrafted 3D-hybrid look with expressive brushwork on stone and cloud, mature mythic silhouette design, rich volumetric atmosphere, subtle film grain, refined cinema color grading.",
+            "negative_prompt": "childish cartoon, plastic CGI, harsh laser sci-fi shields, video-game hex grids, baked-in text, watermarks, flickering light",
+            "aspect_ratio": "16:9",
+            "duration_sec": 2.5,
+            "motion_intensity": "low",
+            "camera_motion_tag": "tilt_up",
+            "reference_image_strategy": "style_ref"
+          },
+          "sfx_cues": [
+            { "at_sec": 3.1, "query": "soft glass harmonic chime resonant swell", "purpose": "Payoff on 'protected it'", "asset_path": null }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scn_02",
+      "title": "The Fall",
+      "arc_beat": "setup",
+      "start_sec": 5.0,
+      "end_sec": 10.0,
+      "duration_sec": 5.0,
+      "start_frame": 150,
+      "duration_frames": 150,
+      "emotion": "unease",
+      "energy": "low",
+      "location_id": "loc_starlight_kingdom",
+      "sentence_ids": ["sent_2", "sent_3"],
+      "narration_summary": "The protective sky silently goes dark, extinguishing every star until only one defies the void.",
+      "shots": [
+        {
+          "shot_id": "sh_02_01",
+          "start_sec": 5.0,
+          "duration_sec": 2.6,
+          "start_frame": 150,
+          "duration_frames": 78,
+          "beat_snapped_frame": 150,
+          "asset_mode": "ai_video",
+          "asset_path": null,
+          "visual_purpose": "Show the eerie silent extinguishing of the star canopy sweeping across the kingdom.",
+          "narration_anchor": "But one night, the sky went silent.",
+          "on_screen_text": null,
+          "shotcraft_ref": "gradient-transition",
+          "continuity_refs": {
+            "characters": [],
+            "locations": ["loc_starlight_kingdom"],
+            "objects": [],
+            "lighting": "light_extinguished_void"
+          },
+          "cinematography": {
+            "shot_size": "WS",
+            "composition": "Wide symmetrical horizon frame: mountain peaks silhouette lower third, expansive sky filling upper two-thirds",
+            "camera_movement": "locked-off static frame to heighten dread and stillness",
+            "lens_language": "35mm equivalent, deep focus, crisp shadow edge",
+            "lighting": "light_extinguished_void",
+            "atmosphere": "Sudden still air, curling veil of ash-dark shadow silently absorbing star clusters"
+          },
+          "transition_in": "j_cut",
+          "transition_out": "hard_cut",
+          "generation_prompt": {
+            "prompt": "Wide symmetrical landscape shot, 35mm theatrical cinema lens, deep focus, stark horizon composition. Above the dark shadowed silhouette of a vast ancient mythic mountain-ringed stone kingdom with terraced basalt viaducts, steep slate roofs, and a tall Central Observatory Spire nestled in misty alpine valleys beneath a protective canopy of stars. Motion: like ink spreading quietly through water, waves of deep midnight darkness silently extinguish constellations across the upper sky from left to right, dimming distant village windows as shadows swallow the citadel. Camera: completely locked-off static tripod shot emphasizing eerie stillness. Lighting: oppressive pitch-indigo darkness swallowing the landscape into crisp silhouette, broken only by the fading remnants of distant blue starlight. Atmosphere: breathless cold stillness, high wispy dark clouds drifting slowly. Style: premium theatrical animated fantasy feature film, painterly handcrafted 3D-hybrid look with expressive brushwork on stone and cloud, mature mythic silhouette design, rich volumetric atmosphere, subtle film grain, refined cinema color grading.",
+            "negative_prompt": "explosions, fireballs, cartoon lightning, childish monsters, sci-fi lasers, baked-in text, watermarks, camera shake",
+            "aspect_ratio": "16:9",
+            "duration_sec": 3.1,
+            "motion_intensity": "low",
+            "camera_motion_tag": "static_locked",
+            "reference_image_strategy": "style_ref"
+          },
+          "sfx_cues": [
+            { "at_sec": 5.0, "query": "deep sub bass drop vacuum silence whoosh", "purpose": "All ambient starlight cuts to dead hush", "asset_path": null }
+          ]
+        },
+        {
+          "shot_id": "sh_02_02",
+          "start_sec": 7.6,
+          "duration_sec": 2.4,
+          "start_frame": 228,
+          "duration_frames": 72,
+          "beat_snapped_frame": 228,
+          "asset_mode": "ai_video",
+          "asset_path": null,
+          "visual_purpose": "Isolate the single surviving star in near-total void, creating a fragile visual thread into Act 3.",
+          "narration_anchor": "Every star disappeared… except one.",
+          "on_screen_text": null,
+          "shotcraft_ref": "circle-match-iris",
+          "continuity_refs": {
+            "characters": [],
+            "locations": ["loc_starlight_kingdom"],
+            "objects": [],
+            "lighting": "light_extinguished_void"
+          },
+          "cinematography": {
+            "shot_size": "ELS",
+            "composition": "Minimalist negative space: 95% dark abyssal indigo sky, single radiant amber-gold star dead center waiting for match cut to lantern",
+            "camera_movement": "glacial slow push-in toward the lone surviving star",
+            "lens_language": "85mm telephoto compression, soft atmospheric lens bloom",
+            "lighting": "light_extinguished_void",
+            "atmosphere": "Near-vacuum silence, faint shimmering pulse on the single distant ember of light"
+          },
+          "transition_in": "hard_cut",
+          "transition_out": "match_cut",
+          "generation_prompt": {
+            "prompt": "Minimalist extreme long shot of deep night sky, 85mm theatrical cinema lens, crisp dark expanse with immense negative space. Nearly the entire frame is empty pitch-indigo night above the barely visible razor silhouette of distant jagged mountain peaks. Motion: one solitary warm amber-gold star hovers dead center, flickering gently like a heartbeat refusing to die as faint wisps of high-altitude cloud pass across it. Camera: glacial smooth slow push-in centering directly on the lone star. Lighting: oppressive pitch-indigo darkness swallowing the landscape into crisp silhouette, broken only by one solitary defiant pinpoint of warm amber-gold starlight high above. Atmosphere: hushed fragile stillness, delicate natural film grain and subtle star halation. Style: premium theatrical animated fantasy feature film, painterly handcrafted 3D-hybrid look with expressive brushwork on stone and cloud, mature mythic silhouette design, rich volumetric atmosphere, subtle film grain, refined cinema color grading.",
+            "negative_prompt": "crowded starfield, galaxy swirls, cartoon sparkles, lens flare spam, baked-in text, watermarks, bright daylight",
+            "aspect_ratio": "16:9",
+            "duration_sec": 2.9,
+            "motion_intensity": "low",
+            "camera_motion_tag": "slow_push_in",
+            "reference_image_strategy": "style_ref"
+          },
+          "sfx_cues": [
+            { "at_sec": 8.9, "query": "single delicate piano high note sustain", "purpose": "Emotional pinpoint on 'except one'", "asset_path": null }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scn_03",
+      "title": "The Discovery",
+      "arc_beat": "development",
+      "start_sec": 10.0,
+      "end_sec": 16.0,
+      "duration_sec": 6.0,
+      "start_frame": 300,
+      "duration_frames": 180,
+      "emotion": "discovery",
+      "energy": "medium",
+      "location_id": "loc_forgotten_cavern",
+      "sentence_ids": ["sent_4"],
+      "narration_summary": "Match-cutting from the lone star into Mara's warm lantern, she descends beneath the mountain and discovers the Star-Core.",
+      "shots": [
+        {
+          "shot_id": "sh_03_01",
+          "start_sec": 10.0,
+          "duration_sec": 3.0,
+          "start_frame": 300,
+          "duration_frames": 90,
+          "beat_snapped_frame": 300,
+          "asset_mode": "ai_video",
+          "asset_path": null,
+          "visual_purpose": "Match-cut the lone star into Mara's handheld lantern flame, revealing her descent into the forgotten mountain cavern.",
+          "narration_anchor": "Deep beneath a forgotten mountain,",
+          "on_screen_text": null,
+          "shotcraft_ref": "depth-layer-moves",
+          "continuity_refs": {
+            "characters": ["char_mara"],
+            "locations": ["loc_forgotten_cavern"],
+            "objects": ["obj_travel_lantern", "obj_starkeeper_cloak"],
+            "lighting": "light_cavern_biolum"
+          },
+          "cinematography": {
+            "shot_size": "WS",
+            "composition": "Diagonal carved stairway leading from upper-left down toward center-right mirror pool; massive wet stone pillars create strong foreground parallax",
+            "camera_movement": "smooth lateral tracking dolly right matching Mara's descent",
+            "lens_language": "35mm theatrical lens, rich foreground pillar occlusion, moderate depth of field",
+            "lighting": "light_cavern_biolum",
+            "atmosphere": "Cold subterranean dampness, drifting mist curling above glassy black water, faint echo drip"
+          },
+          "transition_in": "match_cut",
+          "transition_out": "cut_on_action",
+          "generation_prompt": {
+            "prompt": "Wide atmospheric tracking shot, 35mm theatrical cinema lens, layered foreground stone pillar depth. Mara, a 14-year-old girl with realistic painterly feature-animation proportions, dark windblown hair tied loosely at the nape, weathered calm features, wearing a charcoal-slate wool tunic with silver star-chart stitching, dark leather satchel strap, and a heavy hooded midnight-indigo cloak with tarnished bronze trim, carefully descends wet ancient stone steps carrying a battered dark brass handheld field lantern with smoked curved glass casting a small unsteady warm amber flame. Set inside a colossal ancient subterranean cavern hollowed beneath a forgotten mountain, dark wet granite pillars carved with tarnished bronze celestial rings, a glassy shallow mirror-still black pool, and a vaulted cathedral-like stone ceiling. Motion: she moves steadily from upper-left toward center-right, her cloak brushing wet stone while tiny warm lantern ripples reflect across the black pool far below. Camera: smooth lateral tracking dolly moving right with subtle parallax behind monumental dark stone pillars. Lighting: dramatic chiaroscuro lighting with a battered brass lantern casting warm amber light across wet granite from frame-left, balanced by a faint distant cool cyan pulse ahead. Atmosphere: cool damp mist, fine suspended dust caught in lantern light. Style: premium theatrical animated fantasy feature film, painterly handcrafted 3D-hybrid look with expressive brushwork on stone and cloud, mature mythic silhouette design, rich volumetric atmosphere, subtle film grain, refined cinema color grading.",
+            "negative_prompt": "childish cartoon, chibi proportions, oversized anime eyes, plastic CGI, bright evenly lit cave, modern flashlight, baked-in text, watermarks, warped hands",
+            "aspect_ratio": "16:9",
+            "duration_sec": 3.5,
+            "motion_intensity": "medium",
+            "camera_motion_tag": "tracking_follow_right",
+            "reference_image_strategy": "character_sheet"
+          },
+          "sfx_cues": [
+            { "at_sec": 10.2, "query": "cavern water drip distant echo footsteps stone", "purpose": "Ground acoustic space beneath the mountain", "asset_path": null }
+          ]
+        },
+        {
+          "shot_id": "sh_03_02",
+          "start_sec": 13.0,
+          "duration_sec": 3.0,
+          "start_frame": 390,
+          "duration_frames": 90,
+          "beat_snapped_frame": 390,
+          "asset_mode": "ai_video",
+          "asset_path": null,
+          "visual_purpose": "Reveal the emotional bond as the hovering Star-Core pulses in recognition on 'remembered her name'.",
+          "narration_anchor": "a young girl discovered a light that remembered her name.",
+          "on_screen_text": null,
+          "shotcraft_ref": "spotlight-hero-card",
+          "continuity_refs": {
+            "characters": ["char_mara"],
+            "locations": ["loc_forgotten_cavern"],
+            "objects": ["obj_star_core", "obj_travel_lantern"],
+            "lighting": "light_cavern_biolum"
+          },
+          "cinematography": {
+            "shot_size": "MCU",
+            "composition": "Over-shoulder/3-quarter profile framing: Mara positioned left third, lowered brass lantern out of focus, floating Star-Core glowing right third reflecting warmly in her eyes",
+            "camera_movement": "gentle slow push-in toward Mara's face and the hovering crystal",
+            "lens_language": "65mm equivalent, shallow depth of field with luminous bokeh reflections",
+            "lighting": "light_cavern_biolum",
+            "atmosphere": "Delicate drifting motes pulled gently toward the humming Star-Core"
+          },
+          "transition_in": "cut_on_action",
+          "transition_out": "cut_on_action",
+          "generation_prompt": {
+            "prompt": "Medium close-up three-quarter profile shot, 65mm theatrical cinema lens, shallow depth of field. Mara, a 14-year-old girl with realistic painterly feature-animation proportions, dark windblown hair tied loosely at the nape, weathered calm features, wearing a charcoal-slate wool tunic with silver star-chart stitching, dark leather satchel strap, and a heavy hooded midnight-indigo cloak with tarnished bronze trim, stands breathless at the edge of the black mirror pool gazing right toward a floating faceted translucent crystal star-core the size of two cupped hands containing swirling threads of warm amber-gold (#F59E0B) and celestial cyan (#38BDF8) starlight inside delicate ancient fissures. Set inside a colossal ancient subterranean cavern hollowed beneath a forgotten mountain, dark wet granite pillars carved with tarnished bronze celestial rings, a glassy shallow mirror-still black pool, and a vaulted cathedral-like stone ceiling. Motion: as Mara lowers her battered dark brass lantern slightly, the hovering star-core pulses brighter once in gentle recognition, casting shimmering cyan-and-gold reflections across her eyes and cheekbones while tiny specks of mist drift inward. Camera: gentle slow dolly push-in uniting Mara and the star-core. Lighting: dramatic chiaroscuro lighting with a battered brass lantern casting warm amber light across wet granite from frame-left, balanced by the cool cyan-and-gold pulse of the floating star-core reflecting across black mirror water. Atmosphere: hushed magical dust suspended in light beams. Style: premium theatrical animated fantasy feature film, painterly handcrafted 3D-hybrid look with expressive brushwork on stone and cloud, mature mythic silhouette design, rich volumetric atmosphere, subtle film grain, refined cinema color grading.",
+            "negative_prompt": "childish cartoon, oversized glossy anime eyes, goofy smile, neon pink/purple glare, plastic skin, baked-in text, watermarks, distorted face",
+            "aspect_ratio": "16:9",
+            "duration_sec": 3.5,
+            "motion_intensity": "low",
+            "camera_motion_tag": "slow_push_in",
+            "reference_image_strategy": "character_sheet"
+          },
+          "sfx_cues": [
+            { "at_sec": 14.3, "query": "crystalline resonant hum heartbeat pulse", "purpose": "Star-core recognition cue on 'remembered her name'", "asset_path": null }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scn_04",
+      "title": "The Revelation",
+      "arc_beat": "climax",
+      "start_sec": 16.0,
+      "end_sec": 23.0,
+      "duration_sec": 7.0,
+      "start_frame": 480,
+      "duration_frames": 210,
+      "emotion": "revelation",
+      "energy": "high",
+      "location_id": "loc_forgotten_cavern",
+      "sentence_ids": ["sent_5", "sent_6"],
+      "narration_summary": "Mara's touch triggers the ancient Star-Core, illuminating hidden celestial maps etched across the entire cavern.",
+      "shots": [
+        {
+          "shot_id": "sh_04_01",
+          "start_sec": 16.0,
+          "duration_sec": 3.2,
+          "start_frame": 480,
+          "duration_frames": 96,
+          "beat_snapped_frame": 480,
+          "asset_mode": "ai_video",
+          "asset_path": null,
+          "visual_purpose": "Deliver the tactile turning point: Mara's fingertips make contact with the Star-Core and ignite liquid starlight.",
+          "narration_anchor": "And when she touched it, an ancient truth awakened…",
+          "on_screen_text": null,
+          "shotcraft_ref": "crash-zoom-punch",
+          "continuity_refs": {
+            "characters": ["char_mara"],
+            "locations": ["loc_forgotten_cavern"],
+            "objects": ["obj_star_core"],
+            "lighting": "light_awakening_supernova"
+          },
+          "cinematography": {
+            "shot_size": "ECU",
+            "composition": "Center-weighted macro tension: Mara's slender weathered fingers entering from left meeting the faceted core right-of-center over dark blurred water",
+            "camera_movement": "subtle micro-push then gentle recoil wave on contact",
+            "lens_language": "100mm macro cinema lens, razor-thin shallow depth of field, golden bokeh",
+            "lighting": "light_awakening_supernova",
+            "atmosphere": "Radial shockwave ripple of golden-cyan dust and delicate liquid light filaments"
+          },
+          "transition_in": "cut_on_action",
+          "transition_out": "flash_cut",
+          "generation_prompt": {
+            "prompt": "Extreme close-up macro shot, 100mm theatrical cinema lens, razor-thin shallow depth of field. Mara's weathered human hand reaching gracefully from frame-left makes gentle fingertip contact with a floating faceted translucent crystal star-core the size of two cupped hands containing swirling threads of warm amber-gold (#F59E0B) and celestial cyan (#38BDF8) starlight inside delicate ancient fissures. Set inside a colossal ancient subterranean cavern hollowed beneath a forgotten mountain, dark wet granite pillars carved with tarnished bronze celestial rings, a glassy shallow mirror-still black pool, and a vaulted cathedral-like stone ceiling. Motion: at the instant of touch, delicate veins of molten amber-gold and cyan starlight ignite outward from the core across her knuckles and sleeve edge, sending a silent concentric shockwave of luminous dust across the dark background. Camera: subtle slow push-in easing gently backward as the luminous pulse ripples past lens. Lighting: radiant volumetric beams of celestial cyan (#38BDF8) and molten amber-gold (#F59E0B) erupting from the Star-Core against deep midnight navy shadows without clipping flat white. Atmosphere: suspended glittering micro-embers in slow graceful drift. Style: premium theatrical animated fantasy feature film, painterly handcrafted 3D-hybrid look with expressive brushwork on stone and cloud, mature mythic silhouette design, rich volumetric atmosphere, subtle film grain, refined cinema color grading.",
+            "negative_prompt": "extra fingers, warped hands, cartoonish lightning bolts, flat white blowout, video-game magic circles, baked-in text, watermarks",
+            "aspect_ratio": "16:9",
+            "duration_sec": 3.7,
+            "motion_intensity": "high",
+            "camera_motion_tag": "macro_contact_recoil",
+            "reference_image_strategy": "first_frame"
+          },
+          "sfx_cues": [
+            { "at_sec": 17.5, "query": "orchestral riser deep chime resonant impact", "purpose": "Ignition moment on fingertip touch", "asset_path": null }
+          ]
+        },
+        {
+          "shot_id": "sh_04_02",
+          "start_sec": 19.2,
+          "duration_sec": 3.8,
+          "start_frame": 576,
+          "duration_frames": 114,
+          "beat_snapped_frame": 576,
+          "asset_mode": "ai_video",
+          "asset_path": null,
+          "visual_purpose": "Deliver the awe-inspiring payoff: thousands of dormant stars awaken inside the vaulted ceiling, mirroring the cosmos.",
+          "narration_anchor": "The stars were never gone. They were waiting.",
+          "on_screen_text": null,
+          "shotcraft_ref": "steep-tilt-glide",
+          "continuity_refs": {
+            "characters": ["char_mara"],
+            "locations": ["loc_forgotten_cavern"],
+            "objects": ["obj_star_core", "obj_starkeeper_cloak"],
+            "lighting": "light_awakening_supernova"
+          },
+          "cinematography": {
+            "shot_size": "WS",
+            "composition": "Monumental cathedral verticality: tiny silhouette of Mara standing on the mirror pool bottom center, towering granite ribs arching skyward into glowing bronze-and-starlight dome",
+            "camera_movement": "sweeping upward curved crane tilt + slow counter-clockwise orbit revealing the whole cavern constellation map",
+            "lens_language": "18mm ultra-wide theatrical lens, crisp edge-to-edge architectural majesty",
+            "lighting": "light_awakening_supernova",
+            "atmosphere": "Rising ribbons of luminous stardust spiraling up between ancient granite pillars reflecting perfectly in black water"
+          },
+          "transition_in": "flash_cut",
+          "transition_out": "l_cut",
+          "generation_prompt": {
+            "prompt": "Sweeping ultra-wide monumental shot, 18mm theatrical cinema lens, towering cathedral perspective. Small silhouette of Mara, a 14-year-old girl wearing a heavy woven midnight-indigo hooded wool cloak with fine constellation embroidery that shimmers with subtle cyan and gold starlight filaments, stands motionless at the center of the mirror pool beneath the awakening floating star-core. Set inside a colossal ancient subterranean cavern hollowed beneath a forgotten mountain, dark wet granite pillars carved with tarnished bronze celestial rings, a glassy shallow mirror-still black pool, and a vaulted cathedral-like stone ceiling. Motion: cascading rivers of luminous cyan and molten gold starlight surge up the carved bronze pillars, awakening thousands of tiny dormant stars embedded across the vaulted stone ceiling like a breathing hidden cosmos reflected symmetrically in the glassy black pool below. Camera: breathtaking curved upward crane orbit sweeping from Mara's reflection up toward the blazing celestial cavern dome. Lighting: radiant volumetric beams of celestial cyan (#38BDF8) and molten amber-gold (#F59E0B) erupting upward from the Star-Core, illuminating ancient bronze ceiling constellations and wrapping Mara in crisp starlight rim illumination. Atmosphere: grand swirling volumetric dust motes and drifting vertical light streams. Style: premium theatrical animated fantasy feature film, painterly handcrafted 3D-hybrid look with expressive brushwork on stone and cloud, mature mythic silhouette design, rich volumetric atmosphere, subtle film grain, refined cinema color grading.",
+            "negative_prompt": "childish cartoon, sci-fi spaceship interior, generic neon grid, flat white clipping, baked-in text, watermarks, low-detail crowd",
+            "aspect_ratio": "16:9",
+            "duration_sec": 4.3,
+            "motion_intensity": "high",
+            "camera_motion_tag": "orbit_crane_up",
+            "reference_image_strategy": "style_ref"
+          },
+          "sfx_cues": [
+            { "at_sec": 19.8, "query": "epic choir pad shimmering starlight swell", "purpose": "Emotional climax on 'never gone. They were waiting.'", "asset_path": null }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scn_05",
+      "title": "The Epic Promise",
+      "arc_beat": "resolution",
+      "start_sec": 23.0,
+      "end_sec": 30.0,
+      "duration_sec": 7.0,
+      "start_frame": 690,
+      "duration_frames": 210,
+      "emotion": "epic_resolve",
+      "energy": "high",
+      "location_id": "loc_mountain_summit",
+      "sentence_ids": ["sent_7"],
+      "narration_summary": "Standing atop the mountain ridge, Mara rises as the awakened Starkeeper while the sky reignites across the valley below.",
+      "shots": [
+        {
+          "shot_id": "sh_05_01",
+          "start_sec": 23.0,
+          "duration_sec": 3.4,
+          "start_frame": 690,
+          "duration_frames": 102,
+          "beat_snapped_frame": 690,
+          "asset_mode": "ai_video",
+          "asset_path": null,
+          "visual_purpose": "Hero transformation moment: Mara's cloak awakens with starlight embroidery in crisp mountain wind.",
+          "narration_anchor": "For the last Starkeeper…",
+          "on_screen_text": null,
+          "shotcraft_ref": null,
+          "continuity_refs": {
+            "characters": ["char_mara"],
+            "locations": ["loc_mountain_summit"],
+            "objects": ["obj_starkeeper_cloak"],
+            "lighting": "light_awakening_supernova"
+          },
+          "cinematography": {
+            "shot_size": "MS",
+            "composition": "Low hero 3/4 rear-to-profile angle, Mara on left third facing right toward darkened kingdom valley below",
+            "camera_movement": "slow heroic clockwise arc around Mara's shoulder revealing her resolute profile",
+            "lens_language": "50mm theatrical lens, subtle shallow depth of field isolating silhouette against wind-swept clouds",
+            "lighting": "light_awakening_supernova",
+            "atmosphere": "Crisp high-altitude wind whipping cloak hem and loose hair strands, faint snow wisps"
+          },
+          "transition_in": "l_cut",
+          "transition_out": "cut_on_action",
+          "generation_prompt": {
+            "prompt": "Low-angle heroic medium shot, 50mm theatrical cinema lens, rich cinema depth of field. Mara, a 14-year-old girl with realistic painterly feature-animation proportions, dark windblown hair tied loosely at the nape, weathered calm features, wearing a charcoal-slate wool tunic with silver star-chart stitching, dark leather satchel strap, and a heavy woven midnight-indigo hooded wool cloak with fine constellation embroidery that shimmers with subtle cyan and gold starlight filaments, stands resolutely on a sheer frost-rimmed basalt mountain summit ledge overlooking a vast shadowed alpine valley and distant darkened kingdom far below, swept by crisp high-altitude wind and clouds. Motion: powerful ridge wind billows her sweeping cloak to the left as delicate threads of cyan and gold starlight trace awake along the embroidered seams; she lifts her chin calmly toward the dark horizon right. Camera: smooth heroic clockwise arc gliding from behind her shoulder to a strong three-quarter profile. Lighting: radiant volumetric beams of celestial cyan (#38BDF8) and molten amber-gold (#F59E0B) wrapping Mara in crisp starlight rim illumination against deep midnight navy shadows (#0B0F17). Atmosphere: drifting frost particles and high moonless cloud mist. Style: premium theatrical animated fantasy feature film, painterly handcrafted 3D-hybrid look with expressive brushwork on stone and cloud, mature mythic silhouette design, rich volumetric atmosphere, subtle film grain, refined cinema color grading.",
+            "negative_prompt": "childish cartoon, superhero cape flapping unrealistically, plastic CGI, modern hiking gear, baked-in text, watermarks, distorted face",
+            "aspect_ratio": "16:9",
+            "duration_sec": 3.9,
+            "motion_intensity": "medium",
+            "camera_motion_tag": "orbit_cw_hero",
+            "reference_image_strategy": "character_sheet"
+          },
+          "sfx_cues": [
+            { "at_sec": 23.2, "query": "alpine ridge wind billowing fabric cloth", "purpose": "Open air scale contrast from cavern", "asset_path": null }
+          ]
+        },
+        {
+          "shot_id": "sh_05_02",
+          "start_sec": 26.4,
+          "duration_sec": 3.6,
+          "start_frame": 792,
+          "duration_frames": 108,
+          "beat_snapped_frame": 792,
+          "asset_mode": "motion_graphics",
+          "asset_path": null,
+          "visual_purpose": "Deliver the final reignited sky reveal and clean theatrical title lockup held ≥ 1.6s over subtle breathing starlight.",
+          "narration_anchor": "…had finally returned.",
+          "on_screen_text": "THE LAST STARKEEPER",
+          "shotcraft_ref": "letterspace-materialize",
+          "continuity_refs": {
+            "characters": ["char_mara"],
+            "locations": ["loc_mountain_summit"],
+            "objects": ["obj_starkeeper_cloak"],
+            "lighting": "light_awakening_supernova"
+          },
+          "cinematography": {
+            "shot_size": "ELS",
+            "composition": "Grand negative-space finale: tiny Mara silhouette on lower-center ridge overlooking valley, immense reigniting star-filled sky above left clean for crisp Space Grotesk title card",
+            "camera_movement": "slow serene pull-back ascending into the renewed firmament",
+            "lens_language": "24mm theatrical wide lens, deep infinity focus, gentle starlight halation",
+            "lighting": "light_awakening_supernova",
+            "atmosphere": "Thousands of warm-gold and cyan stars igniting across the full arc of the sky, crisp quiet resolve"
+          },
+          "transition_in": "cut_on_action",
+          "transition_out": "hold_end",
+          "generation_prompt": {
+            "prompt": "Composite shot: generate a clean text-free theatrical background plate (extreme long shot, 24mm lens, deep focus) of Mara silhouetted small on a sheer frost-rimmed basalt mountain summit ledge overlooking a vast alpine valley far below while thousands of crisp amber-gold (#F59E0B) and celestial cyan (#38BDF8) stars ripple back to life across a vast deep midnight-indigo sky (#0B0F17), leaving generous uncluttered upper sky negative space. Render the title 'THE LAST STARKEEPER' separately inside Remotion using Space Grotesk headline typography with crisp spring tracking and zero baked-in AI text.",
+            "negative_prompt": "baked-in text, AI typography, watermarks, childish sparkles, overcrowded foreground, flat white flash",
+            "aspect_ratio": "16:9",
+            "duration_sec": 4.1,
+            "motion_intensity": "low",
+            "camera_motion_tag": "slow_pull_back",
+            "reference_image_strategy": "style_ref"
+          },
+          "sfx_cues": [
+            { "at_sec": 26.6, "query": "orchestral brass warm resolve sparkle tail", "purpose": "Final theatrical cadence under title", "asset_path": null }
+          ]
+        }
+      ]
+    }
+  ]
+}
